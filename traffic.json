@@ -1,6 +1,6 @@
 {
  "repo": "whiang/Beagle",
- "updated": "2026-12-08T14:28:45.201Z",
+ "updated": "2026-12-09T16:46:57.265Z",
  "views": {
   "2026-10-15": {
    "count": 0,
@@ -215,6 +215,10 @@
    "uniques": 0
   },
   "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
    "count": 0,
    "uniques": 0
   }
@@ -435,43 +439,22 @@
   "2026-12-07": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 16,
+   "uniques": 9
   }
  },
  "last14": {
   "views": {
-   "count": 3,
-   "uniques": 1
+   "count": 0,
+   "uniques": 0
   },
   "clones": {
-   "count": 125,
-   "uniques": 60
+   "count": 136,
+   "uniques": 65
   }
  },
- "referrers": [
-  {
-   "referrer": "github.com",
-   "count": 1,
-   "uniques": 1
-  }
- ],
- "paths": [
-  {
-   "path": "/whiang/Beagle",
-   "title": "Overview",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/whiang/Beagle/actions/runs/41241630778",
-   "title": "/actions/runs/41241630778",
-   "count": 1,
-   "uniques": 1
-  },
-  {
-   "path": "/whiang/Beagle/actions/runs/41241630778/job/124656542970",
-   "title": "/actions/runs/41241630778/job/124656542970",
-   "count": 1,
-   "uniques": 1
-  }
- ]
+ "referrers": [],
+ "paths": []
 }
