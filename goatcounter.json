@@ -1,14 +1,14 @@
 {
  "site": "https://whiang.goatcounter.com",
- "updated": "2026-12-23T10:03:06.586Z",
+ "updated": "2026-12-24T10:25:09.276Z",
  "start": "2026-10-31",
- "total": 28,
+ "total": 29,
  "daily": [],
  "countries": [
   {
    "id": "KR",
    "name": "South Korea",
-   "count": 27,
+   "count": 28,
    "regions": []
   },
   {
